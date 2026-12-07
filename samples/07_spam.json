@@ -1,0 +1,9 @@
+{
+  "message_id": "spam-007@promo.example",
+  "sender": "winner@promo.example",
+  "recipients": ["hello@mailflow.example"],
+  "subject": "You have won the lottery - claim your prize",
+  "html_body": "<p>Act now and click here: http://promo.example/claim</p><script>alert(1)</script>",
+  "sent_at": "2026-12-03T06:00:00+00:00",
+  "attachments": [{"filename": "prize.pdf.exe", "content_type": "application/octet-stream", "size": 4096}]
+}

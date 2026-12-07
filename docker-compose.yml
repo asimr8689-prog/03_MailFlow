@@ -1,0 +1,45 @@
+x-app: &app
+  build: .
+  env_file: .env
+  environment:
+    DATABASE_URL: postgresql+psycopg://mailflow:${POSTGRES_PASSWORD:?set in .env}@db:5432/mailflow
+    REDIS_URL: redis://redis:6379/0
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: mailflow
+      POSTGRES_DB: mailflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set in .env}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mailflow"]
+      interval: 5s
+      retries: 10
+  redis:
+    image: redis:7-alpine
+  migrate:
+    <<: *app
+    command: alembic upgrade head
+    depends_on:
+      db: {condition: service_healthy}
+  api:
+    <<: *app
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+  worker:
+    <<: *app
+    command: celery -A mailflow.worker.celery_app worker --loglevel=INFO
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      redis: {condition: service_started}
+  beat:
+    <<: *app
+    command: celery -A mailflow.worker.celery_app beat --loglevel=INFO --schedule=/tmp/beat-schedule
+    depends_on:
+      redis: {condition: service_started}
+
+volumes:
+  pgdata:

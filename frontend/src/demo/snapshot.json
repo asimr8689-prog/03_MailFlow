@@ -1,0 +1,1740 @@
+{
+ "now": "2026-12-03T22:00:00Z",
+ "details": [
+  {
+   "email": {
+    "id": "584f7eee0a0849cab3478557c45d3b43",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 2,
+    "dedupe_key": "a0067790de765f5cb6b910bd85291cc79572bf13f274ba9c08531b5b9e6e9f7a",
+    "message_id": "spam-007@promo.example",
+    "thread_id": "spam-007@promo.example",
+    "sender": "winner@promo.example",
+    "sender_name": "",
+    "recipients": [
+     "hello@mailflow.example"
+    ],
+    "subject": "You have won the lottery - claim your prize",
+    "body": "Act now and click here: http://promo.example/claim",
+    "attachments": [
+     {
+      "filename": "prize.pdf.exe",
+      "content_type": "application/octet-stream",
+      "size": 4096,
+      "allowed": false,
+      "reason": "dangerous file type"
+     }
+    ],
+    "flags": [
+     "converted_from_html",
+     "blocked_attachment"
+    ],
+    "sent_at": "2026-12-03T06:00:00Z",
+    "received_at": "2026-12-03T12:00:00Z",
+    "source": "fixture",
+    "status": "processed",
+    "queue": "spam",
+    "needs_human": true,
+    "human_reasons": [
+     "blocked_attachment"
+    ],
+    "escalated": false,
+    "processing_ms": 0.215
+   },
+   "analysis": {
+    "id": "078746c3e3c9458490ba3b86dd62a4b3",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 1,
+    "email_id": "584f7eee0a0849cab3478557c45d3b43",
+    "category": "spam",
+    "priority": "low",
+    "sentiment": "neutral",
+    "intent": "unsolicited",
+    "confidence": 0.95,
+    "summary": "Act now and click here: http://promo.example/claim",
+    "entities": [
+     {
+      "type": "url",
+      "value": "http://promo.example/claim"
+     }
+    ],
+    "tasks": [],
+    "deadlines": [],
+    "meeting": null,
+    "provider": "mock",
+    "model": "mock-rules-v1",
+    "is_mock": true,
+    "fallback_reason": ""
+   },
+   "drafts": [],
+   "follow_ups": [],
+   "history": []
+  },
+  {
+   "email": {
+    "id": "4e30dff074d74dd09ed269e57bc7a9ff",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 2,
+    "dedupe_key": "29b21e47c19c010d13c1228c516f5159d8a9d18149d5493dcb9527958cbaa3c8",
+    "message_id": "sales-006@example.de",
+    "thread_id": "sales-006@example.de",
+    "sender": "lena.fischer@example.de",
+    "sender_name": "Lena Fischer",
+    "recipients": [
+     "sales@mailflow.example"
+    ],
+    "subject": "Pricing quote for 40 licences",
+    "body": "Good morning,\n\nWe would like a quote for 40 licences of the enterprise plan.\n\nBest regards,\nLena Fischer",
+    "attachments": [],
+    "flags": [],
+    "sent_at": "2026-12-01T11:20:00+01:00",
+    "received_at": "2026-12-03T12:00:00Z",
+    "source": "fixture",
+    "status": "processed",
+    "queue": "sales",
+    "needs_human": false,
+    "human_reasons": [],
+    "escalated": false,
+    "processing_ms": 0.514
+   },
+   "analysis": {
+    "id": "8631656cda7f43eba4e6434bc988bc84",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 1,
+    "email_id": "4e30dff074d74dd09ed269e57bc7a9ff",
+    "category": "sales",
+    "priority": "normal",
+    "sentiment": "neutral",
+    "intent": "explore_purchase",
+    "confidence": 0.95,
+    "summary": "Good morning, We would like a quote for 40 licences of the enterprise plan.",
+    "entities": [
+     {
+      "type": "contact_name",
+      "value": "Lena Fischer"
+     }
+    ],
+    "tasks": [],
+    "deadlines": [],
+    "meeting": null,
+    "provider": "mock",
+    "model": "mock-rules-v1",
+    "is_mock": true,
+    "fallback_reason": ""
+   },
+   "drafts": [
+    {
+     "id": "78ec0e6b82c340e0959dc1525122fa41",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "4e30dff074d74dd09ed269e57bc7a9ff",
+     "to_address": "lena.fischer@example.de",
+     "subject": "Re: Pricing quote for 40 licences",
+     "body": "Hello Lena,\n\nThank you for your email regarding \"Pricing quote for 40 licences\".\nYour message is awaiting review by our team.\n\nKind regards,\nThe Support Team",
+     "tone": "professional",
+     "status": "pending_approval",
+     "warnings": [],
+     "provider": "mock",
+     "model": "mock-rules-v1",
+     "is_mock": true,
+     "edited": false,
+     "approved_by": "",
+     "approved_hash": "",
+     "decided_at": null,
+     "decision_note": ""
+    }
+   ],
+   "follow_ups": [
+    {
+     "id": "13cff2105f854e99b81eec8e2bf1ed12",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "4e30dff074d74dd09ed269e57bc7a9ff",
+     "dedupe_key": "4e30dff074d74dd09ed269e57bc7a9ff:reply_needed:e3b0c44298fc1c14",
+     "kind": "reply_needed",
+     "title": "Reply to: Pricing quote for 40 licences",
+     "due_at": "2026-12-04T12:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    }
+   ],
+   "history": []
+  },
+  {
+   "email": {
+    "id": "ce4eb55277fa4d249991b3a59d5713b3",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 2,
+    "dedupe_key": "d2a88712e5958a3441fc597f16476b79d04252927b2aed8d5cc746f080cacaa5",
+    "message_id": "support-005@example.org",
+    "thread_id": "support-005@example.org",
+    "sender": "marco.silva@example.org",
+    "sender_name": "Marco Silva",
+    "recipients": [
+     "support@mailflow.example"
+    ],
+    "subject": "Cannot log in to the dashboard",
+    "body": "Hello,\n\nI am unable to log in since this morning; the page shows an error after I enter my code.\nCan you help?\n\nMarco",
+    "attachments": [],
+    "flags": [],
+    "sent_at": "2026-12-03T07:55:00Z",
+    "received_at": "2026-12-03T12:00:00Z",
+    "source": "fixture",
+    "status": "processed",
+    "queue": "support",
+    "needs_human": false,
+    "human_reasons": [],
+    "escalated": false,
+    "processing_ms": 0.583
+   },
+   "analysis": {
+    "id": "5f99114594f14877a4174621403ef18a",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 1,
+    "email_id": "ce4eb55277fa4d249991b3a59d5713b3",
+    "category": "support",
+    "priority": "normal",
+    "sentiment": "neutral",
+    "intent": "request_help",
+    "confidence": 0.95,
+    "summary": "I am unable to log in since this morning; the page shows an error after I enter my code. Can you help?",
+    "entities": [
+     {
+      "type": "contact_name",
+      "value": "Marco Silva"
+     }
+    ],
+    "tasks": [
+     {
+      "description": "Can you help?"
+     }
+    ],
+    "deadlines": [],
+    "meeting": null,
+    "provider": "mock",
+    "model": "mock-rules-v1",
+    "is_mock": true,
+    "fallback_reason": ""
+   },
+   "drafts": [
+    {
+     "id": "85fa60ee9c004aa7a6e8550e45a3dfbe",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "ce4eb55277fa4d249991b3a59d5713b3",
+     "to_address": "marco.silva@example.org",
+     "subject": "Re: Cannot log in to the dashboard",
+     "body": "Hello Marco,\n\nThank you for your email regarding \"Cannot log in to the dashboard\".\nWe are sorry you are running into difficulty. Any further detail, such as the steps you took and any error text, would help the review.\n\nKind regards,\nThe Support Team",
+     "tone": "professional",
+     "status": "pending_approval",
+     "warnings": [],
+     "provider": "mock",
+     "model": "mock-rules-v1",
+     "is_mock": true,
+     "edited": false,
+     "approved_by": "",
+     "approved_hash": "",
+     "decided_at": null,
+     "decision_note": ""
+    }
+   ],
+   "follow_ups": [
+    {
+     "id": "559ca8d781cf4feeba10ac7a28ea6def",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "ce4eb55277fa4d249991b3a59d5713b3",
+     "dedupe_key": "ce4eb55277fa4d249991b3a59d5713b3:reply_needed:e3b0c44298fc1c14",
+     "kind": "reply_needed",
+     "title": "Reply to: Cannot log in to the dashboard",
+     "due_at": "2026-12-04T12:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    },
+    {
+     "id": "0ae15176abae4c86b2eb52dc4515722a",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "ce4eb55277fa4d249991b3a59d5713b3",
+     "dedupe_key": "ce4eb55277fa4d249991b3a59d5713b3:task:737c233f5f652289",
+     "kind": "task",
+     "title": "Can you help?",
+     "due_at": "2026-12-04T12:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    }
+   ],
+   "history": []
+  },
+  {
+   "email": {
+    "id": "53ef3e1d6baa4c6b958c9ebf9eeb8815",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 2,
+    "dedupe_key": "cef678d8fe7272a552e51db83a3baf21a9dcf338d972bf8ebfe636adebb07fb4",
+    "message_id": "invoice-004@northwind.example",
+    "thread_id": "invoice-004@northwind.example",
+    "sender": "billing@northwind.example",
+    "sender_name": "Northwind Billing",
+    "recipients": [
+     "accounts@mailflow.example"
+    ],
+    "subject": "Invoice INV-2026-0418",
+    "body": "Please find attached invoice INV-2026-0418. The amount due is USD 1,250.00.\nPayment due by 2026-12-20.",
+    "attachments": [
+     {
+      "filename": "INV-2026-0418.pdf",
+      "content_type": "application/pdf",
+      "size": 28,
+      "allowed": true,
+      "reason": ""
+     }
+    ],
+    "flags": [],
+    "sent_at": "2026-12-02T16:30:00Z",
+    "received_at": "2026-12-03T12:00:00Z",
+    "source": "fixture",
+    "status": "processed",
+    "queue": "finance",
+    "needs_human": true,
+    "human_reasons": [
+     "invoices"
+    ],
+    "escalated": false,
+    "processing_ms": 0.49
+   },
+   "analysis": {
+    "id": "a2e865db0945411cbab1ebaf1f308c49",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 1,
+    "email_id": "53ef3e1d6baa4c6b958c9ebf9eeb8815",
+    "category": "invoice",
+    "priority": "normal",
+    "sentiment": "neutral",
+    "intent": "billing",
+    "confidence": 0.95,
+    "summary": "Please find attached invoice INV-2026-0418. The amount due is USD 1,250.00.",
+    "entities": [
+     {
+      "type": "money",
+      "value": "USD 1,250.00"
+     },
+     {
+      "type": "invoice_number",
+      "value": "INV-2026-0418"
+     },
+     {
+      "type": "contact_name",
+      "value": "Northwind Billing"
+     }
+    ],
+    "tasks": [
+     {
+      "description": "Please find attached invoice INV-2026-0418."
+     }
+    ],
+    "deadlines": [
+     {
+      "phrase": "due by 2026-12-20",
+      "due_at": "2026-12-20T17:00:00+00:00"
+     }
+    ],
+    "meeting": null,
+    "provider": "mock",
+    "model": "mock-rules-v1",
+    "is_mock": true,
+    "fallback_reason": ""
+   },
+   "drafts": [],
+   "follow_ups": [
+    {
+     "id": "09ad831752414a4dae603f6de05af24f",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "53ef3e1d6baa4c6b958c9ebf9eeb8815",
+     "dedupe_key": "53ef3e1d6baa4c6b958c9ebf9eeb8815:reply_needed:e3b0c44298fc1c14",
+     "kind": "reply_needed",
+     "title": "Reply to: Invoice INV-2026-0418",
+     "due_at": "2026-12-05T12:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    },
+    {
+     "id": "03bfee73e1144a7ab591a845757626e2",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "53ef3e1d6baa4c6b958c9ebf9eeb8815",
+     "dedupe_key": "53ef3e1d6baa4c6b958c9ebf9eeb8815:deadline:78027b02ad13740e",
+     "kind": "deadline",
+     "title": "Deadline 'due by 2026-12-20'",
+     "due_at": "2026-12-19T17:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    },
+    {
+     "id": "1f0041db40b445d2b5fec68a68e282e6",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "53ef3e1d6baa4c6b958c9ebf9eeb8815",
+     "dedupe_key": "53ef3e1d6baa4c6b958c9ebf9eeb8815:task:8aeb783b2ac56287",
+     "kind": "task",
+     "title": "Please find attached invoice INV-2026-0418.",
+     "due_at": "2026-12-05T12:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    }
+   ],
+   "history": []
+  },
+  {
+   "email": {
+    "id": "95c55169963d42859d1fc880a3ebfff1",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 2,
+    "dedupe_key": "652ed806cb63ee0f92e59b26e8a7b2973f910044340664395e1c2c356e4b9076",
+    "message_id": "meeting-003@example.com",
+    "thread_id": "meeting-003@example.com",
+    "sender": "priya.nair@example.com",
+    "sender_name": "Priya Nair",
+    "recipients": [
+     "partnerships@mailflow.example"
+    ],
+    "subject": "Meeting to plan the rollout",
+    "body": "Hi team,\n\nCould we schedule a meeting next Tuesday to plan the rollout?\nPlease send the draft agenda by December 7.\n\nRegards,\nPriya",
+    "attachments": [],
+    "flags": [],
+    "sent_at": "2026-12-03T10:00:00Z",
+    "received_at": "2026-12-03T12:00:00Z",
+    "source": "fixture",
+    "status": "processed",
+    "queue": "scheduling",
+    "needs_human": true,
+    "human_reasons": [
+     "meetings"
+    ],
+    "escalated": false,
+    "processing_ms": 1.193
+   },
+   "analysis": {
+    "id": "fd4f18ac81394c7988d447078ef60f2d",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 1,
+    "email_id": "95c55169963d42859d1fc880a3ebfff1",
+    "category": "meeting",
+    "priority": "normal",
+    "sentiment": "neutral",
+    "intent": "schedule_meeting",
+    "confidence": 0.95,
+    "summary": "Could we schedule a meeting next Tuesday to plan the rollout? Please send the draft agenda by December 7.",
+    "entities": [
+     {
+      "type": "contact_name",
+      "value": "Priya Nair"
+     }
+    ],
+    "tasks": [
+     {
+      "description": "Please send the draft agenda by December 7."
+     }
+    ],
+    "deadlines": [
+     {
+      "phrase": "by December 7",
+      "due_at": "2026-12-07T17:00:00+00:00"
+     }
+    ],
+    "meeting": {
+     "evidence": "Could we schedule a meeting next Tuesday to plan the rollout?",
+     "when_phrase": "next Tuesday"
+    },
+    "provider": "mock",
+    "model": "mock-rules-v1",
+    "is_mock": true,
+    "fallback_reason": ""
+   },
+   "drafts": [
+    {
+     "id": "85ccddd1e3f2436da7e019b1c5b83d00",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "95c55169963d42859d1fc880a3ebfff1",
+     "to_address": "priya.nair@example.com",
+     "subject": "Re: Meeting to plan the rollout",
+     "body": "Hi Priya,\n\nThanks so much for getting in touch about \"Meeting to plan the rollout\"!\nYour meeting request is awaiting confirmation; no time has been agreed yet.\n\nCheers,\nThe Support Team",
+     "tone": "friendly",
+     "status": "pending_approval",
+     "warnings": [],
+     "provider": "mock",
+     "model": "mock-rules-v1",
+     "is_mock": true,
+     "edited": false,
+     "approved_by": "",
+     "approved_hash": "",
+     "decided_at": null,
+     "decision_note": ""
+    }
+   ],
+   "follow_ups": [
+    {
+     "id": "65b5585c880b43ef84496cccf5259b3d",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "95c55169963d42859d1fc880a3ebfff1",
+     "dedupe_key": "95c55169963d42859d1fc880a3ebfff1:reply_needed:e3b0c44298fc1c14",
+     "kind": "reply_needed",
+     "title": "Reply to: Meeting to plan the rollout",
+     "due_at": "2026-12-04T12:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    },
+    {
+     "id": "f7cd7f87c346461492c28effbdec51af",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "95c55169963d42859d1fc880a3ebfff1",
+     "dedupe_key": "95c55169963d42859d1fc880a3ebfff1:deadline:ce1c976028f2b894",
+     "kind": "deadline",
+     "title": "Deadline 'by December 7'",
+     "due_at": "2026-12-06T17:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    },
+    {
+     "id": "d0e220cf73c44c00ab33b48b166ab301",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "95c55169963d42859d1fc880a3ebfff1",
+     "dedupe_key": "95c55169963d42859d1fc880a3ebfff1:task:1ea0b8f31219d2f4",
+     "kind": "task",
+     "title": "Please send the draft agenda by December 7.",
+     "due_at": "2026-12-04T12:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    },
+    {
+     "id": "7f4482c52b6747ff917ef7e61d43ab33",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "95c55169963d42859d1fc880a3ebfff1",
+     "dedupe_key": "95c55169963d42859d1fc880a3ebfff1:meeting:e3b0c44298fc1c14",
+     "kind": "meeting",
+     "title": "Respond to meeting request: Meeting to plan the rollout",
+     "due_at": "2026-12-04T12:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    }
+   ],
+   "history": []
+  },
+  {
+   "email": {
+    "id": "75f50979d6a24184930637b4afe07bbc",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 2,
+    "dedupe_key": "a1b2d2a28c6e8ee7c03ba3ae6ed5314124973f5fa447b5a64bb4e58213056c5f",
+    "message_id": "complaint-002@example.net",
+    "thread_id": "complaint-002@example.net",
+    "sender": "daniel.reyes@example.net",
+    "sender_name": "Daniel Reyes",
+    "recipients": [
+     "support@mailflow.example"
+    ],
+    "subject": "URGENT complaint: duplicate charge again",
+    "body": "This is unacceptable. We were charged twice for order ORD-5521 and it is the third time.\nI need this reviewed immediately or we will cancel our subscription.\n\nDaniel Reyes\n+1 415 555 0134",
+    "attachments": [],
+    "flags": [],
+    "sent_at": "2026-12-03T08:40:00Z",
+    "received_at": "2026-12-03T12:00:00Z",
+    "source": "fixture",
+    "status": "processed",
+    "queue": "priority-review",
+    "needs_human": true,
+    "human_reasons": [
+     "urgent-complaint",
+     "urgent-any",
+     "complaints",
+     "urgent_priority"
+    ],
+    "escalated": true,
+    "processing_ms": 0.607
+   },
+   "analysis": {
+    "id": "e38f9a4a1d3d4aaf9797dafe61d3723b",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 1,
+    "email_id": "75f50979d6a24184930637b4afe07bbc",
+    "category": "complaint",
+    "priority": "urgent",
+    "sentiment": "negative",
+    "intent": "report_dissatisfaction",
+    "confidence": 0.95,
+    "summary": "This is unacceptable. We were charged twice for order ORD-5521 and it is the third time.",
+    "entities": [
+     {
+      "type": "phone",
+      "value": "+1 415 555 0134"
+     },
+     {
+      "type": "order_number",
+      "value": "ORD-5521"
+     },
+     {
+      "type": "contact_name",
+      "value": "Daniel Reyes"
+     }
+    ],
+    "tasks": [],
+    "deadlines": [],
+    "meeting": null,
+    "provider": "mock",
+    "model": "mock-rules-v1",
+    "is_mock": true,
+    "fallback_reason": ""
+   },
+   "drafts": [
+    {
+     "id": "0f17f6dce2824525b26e0b2acaa8088b",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "75f50979d6a24184930637b4afe07bbc",
+     "to_address": "daniel.reyes@example.net",
+     "subject": "Re: URGENT complaint: duplicate charge again",
+     "body": "Dear Daniel Reyes,\n\nWe acknowledge receipt of your correspondence concerning \"URGENT complaint: duplicate charge again\".\nWe are sorry to hear about your experience. Your concern is awaiting review by our team.\n\nYours faithfully,\nThe Support Team",
+     "tone": "formal",
+     "status": "pending_approval",
+     "warnings": [],
+     "provider": "mock",
+     "model": "mock-rules-v1",
+     "is_mock": true,
+     "edited": false,
+     "approved_by": "",
+     "approved_hash": "",
+     "decided_at": null,
+     "decision_note": ""
+    }
+   ],
+   "follow_ups": [
+    {
+     "id": "04c76b37ddcb4e168a26ab2b22da21a6",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "75f50979d6a24184930637b4afe07bbc",
+     "dedupe_key": "75f50979d6a24184930637b4afe07bbc:reply_needed:e3b0c44298fc1c14",
+     "kind": "reply_needed",
+     "title": "Reply to: URGENT complaint: duplicate charge again",
+     "due_at": "2026-12-03T14:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    }
+   ],
+   "history": []
+  },
+  {
+   "email": {
+    "id": "588e3d26d4454084a20ccc5b7cf26414",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 2,
+    "dedupe_key": "a516217be51f5a60b837826b88282ef743a8cee84f7a7cb3f09fc9233870d7b2",
+    "message_id": "inquiry-001@example.org",
+    "thread_id": "inquiry-001@example.org",
+    "sender": "ayesha.khan@example.org",
+    "sender_name": "Ayesha Khan",
+    "recipients": [
+     "hello@mailflow.example"
+    ],
+    "subject": "Question about data export",
+    "body": "Hello,\n\nI was wondering whether your product supports exporting reports as CSV.\nCould you tell me which plans include it?\n\nThanks,\nAyesha Khan",
+    "attachments": [],
+    "flags": [],
+    "sent_at": "2026-12-03T09:15:00+05:00",
+    "received_at": "2026-12-03T12:00:00Z",
+    "source": "fixture",
+    "status": "processed",
+    "queue": "customer-service",
+    "needs_human": false,
+    "human_reasons": [],
+    "escalated": false,
+    "processing_ms": 3.413
+   },
+   "analysis": {
+    "id": "c3fbb3f19eec4063845686b68d8ae4d4",
+    "created_at": "2026-12-03T12:00:00Z",
+    "version": 1,
+    "email_id": "588e3d26d4454084a20ccc5b7cf26414",
+    "category": "inquiry",
+    "priority": "normal",
+    "sentiment": "positive",
+    "intent": "request_information",
+    "confidence": 0.95,
+    "summary": "I was wondering whether your product supports exporting reports as CSV. Could you tell me which plans include it?",
+    "entities": [
+     {
+      "type": "contact_name",
+      "value": "Ayesha Khan"
+     }
+    ],
+    "tasks": [
+     {
+      "description": "Could you tell me which plans include it?"
+     }
+    ],
+    "deadlines": [],
+    "meeting": null,
+    "provider": "mock",
+    "model": "mock-rules-v1",
+    "is_mock": true,
+    "fallback_reason": ""
+   },
+   "drafts": [
+    {
+     "id": "cbdb9a2c82044e02bbe499fa2a549a88",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "588e3d26d4454084a20ccc5b7cf26414",
+     "to_address": "ayesha.khan@example.org",
+     "subject": "Re: Question about data export",
+     "body": "Hello Ayesha,\n\nThank you for your email regarding \"Question about data export\".\nYour message is awaiting review by our team.\n\nKind regards,\nThe Support Team",
+     "tone": "professional",
+     "status": "pending_approval",
+     "warnings": [],
+     "provider": "mock",
+     "model": "mock-rules-v1",
+     "is_mock": true,
+     "edited": false,
+     "approved_by": "",
+     "approved_hash": "",
+     "decided_at": null,
+     "decision_note": ""
+    }
+   ],
+   "follow_ups": [
+    {
+     "id": "467f31b9118743bc8c8b85a3e53b2832",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "588e3d26d4454084a20ccc5b7cf26414",
+     "dedupe_key": "588e3d26d4454084a20ccc5b7cf26414:reply_needed:e3b0c44298fc1c14",
+     "kind": "reply_needed",
+     "title": "Reply to: Question about data export",
+     "due_at": "2026-12-04T12:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    },
+    {
+     "id": "6ca442eb8f0f4fca94c6bde562c4bb72",
+     "created_at": "2026-12-03T12:00:00Z",
+     "version": 1,
+     "email_id": "588e3d26d4454084a20ccc5b7cf26414",
+     "dedupe_key": "588e3d26d4454084a20ccc5b7cf26414:task:f0a44f41db939c92",
+     "kind": "task",
+     "title": "Could you tell me which plans include it?",
+     "due_at": "2026-12-04T12:00:00Z",
+     "status": "pending",
+     "reminded_at": null,
+     "completed_at": null
+    }
+   ],
+   "history": []
+  }
+ ],
+ "drafts": [
+  {
+   "id": "cbdb9a2c82044e02bbe499fa2a549a88",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "588e3d26d4454084a20ccc5b7cf26414",
+   "to_address": "ayesha.khan@example.org",
+   "subject": "Re: Question about data export",
+   "body": "Hello Ayesha,\n\nThank you for your email regarding \"Question about data export\".\nYour message is awaiting review by our team.\n\nKind regards,\nThe Support Team",
+   "tone": "professional",
+   "status": "pending_approval",
+   "warnings": [],
+   "provider": "mock",
+   "model": "mock-rules-v1",
+   "is_mock": true,
+   "edited": false,
+   "approved_by": "",
+   "approved_hash": "",
+   "decided_at": null,
+   "decision_note": ""
+  },
+  {
+   "id": "0f17f6dce2824525b26e0b2acaa8088b",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "75f50979d6a24184930637b4afe07bbc",
+   "to_address": "daniel.reyes@example.net",
+   "subject": "Re: URGENT complaint: duplicate charge again",
+   "body": "Dear Daniel Reyes,\n\nWe acknowledge receipt of your correspondence concerning \"URGENT complaint: duplicate charge again\".\nWe are sorry to hear about your experience. Your concern is awaiting review by our team.\n\nYours faithfully,\nThe Support Team",
+   "tone": "formal",
+   "status": "pending_approval",
+   "warnings": [],
+   "provider": "mock",
+   "model": "mock-rules-v1",
+   "is_mock": true,
+   "edited": false,
+   "approved_by": "",
+   "approved_hash": "",
+   "decided_at": null,
+   "decision_note": ""
+  },
+  {
+   "id": "85ccddd1e3f2436da7e019b1c5b83d00",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "95c55169963d42859d1fc880a3ebfff1",
+   "to_address": "priya.nair@example.com",
+   "subject": "Re: Meeting to plan the rollout",
+   "body": "Hi Priya,\n\nThanks so much for getting in touch about \"Meeting to plan the rollout\"!\nYour meeting request is awaiting confirmation; no time has been agreed yet.\n\nCheers,\nThe Support Team",
+   "tone": "friendly",
+   "status": "pending_approval",
+   "warnings": [],
+   "provider": "mock",
+   "model": "mock-rules-v1",
+   "is_mock": true,
+   "edited": false,
+   "approved_by": "",
+   "approved_hash": "",
+   "decided_at": null,
+   "decision_note": ""
+  },
+  {
+   "id": "85fa60ee9c004aa7a6e8550e45a3dfbe",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "ce4eb55277fa4d249991b3a59d5713b3",
+   "to_address": "marco.silva@example.org",
+   "subject": "Re: Cannot log in to the dashboard",
+   "body": "Hello Marco,\n\nThank you for your email regarding \"Cannot log in to the dashboard\".\nWe are sorry you are running into difficulty. Any further detail, such as the steps you took and any error text, would help the review.\n\nKind regards,\nThe Support Team",
+   "tone": "professional",
+   "status": "pending_approval",
+   "warnings": [],
+   "provider": "mock",
+   "model": "mock-rules-v1",
+   "is_mock": true,
+   "edited": false,
+   "approved_by": "",
+   "approved_hash": "",
+   "decided_at": null,
+   "decision_note": ""
+  },
+  {
+   "id": "78ec0e6b82c340e0959dc1525122fa41",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "4e30dff074d74dd09ed269e57bc7a9ff",
+   "to_address": "lena.fischer@example.de",
+   "subject": "Re: Pricing quote for 40 licences",
+   "body": "Hello Lena,\n\nThank you for your email regarding \"Pricing quote for 40 licences\".\nYour message is awaiting review by our team.\n\nKind regards,\nThe Support Team",
+   "tone": "professional",
+   "status": "pending_approval",
+   "warnings": [],
+   "provider": "mock",
+   "model": "mock-rules-v1",
+   "is_mock": true,
+   "edited": false,
+   "approved_by": "",
+   "approved_hash": "",
+   "decided_at": null,
+   "decision_note": ""
+  }
+ ],
+ "follow_ups": [
+  {
+   "id": "04c76b37ddcb4e168a26ab2b22da21a6",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "75f50979d6a24184930637b4afe07bbc",
+   "dedupe_key": "75f50979d6a24184930637b4afe07bbc:reply_needed:e3b0c44298fc1c14",
+   "kind": "reply_needed",
+   "title": "Reply to: URGENT complaint: duplicate charge again",
+   "due_at": "2026-12-03T14:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "overdue"
+  },
+  {
+   "id": "467f31b9118743bc8c8b85a3e53b2832",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "588e3d26d4454084a20ccc5b7cf26414",
+   "dedupe_key": "588e3d26d4454084a20ccc5b7cf26414:reply_needed:e3b0c44298fc1c14",
+   "kind": "reply_needed",
+   "title": "Reply to: Question about data export",
+   "due_at": "2026-12-04T12:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  },
+  {
+   "id": "6ca442eb8f0f4fca94c6bde562c4bb72",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "588e3d26d4454084a20ccc5b7cf26414",
+   "dedupe_key": "588e3d26d4454084a20ccc5b7cf26414:task:f0a44f41db939c92",
+   "kind": "task",
+   "title": "Could you tell me which plans include it?",
+   "due_at": "2026-12-04T12:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  },
+  {
+   "id": "65b5585c880b43ef84496cccf5259b3d",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "95c55169963d42859d1fc880a3ebfff1",
+   "dedupe_key": "95c55169963d42859d1fc880a3ebfff1:reply_needed:e3b0c44298fc1c14",
+   "kind": "reply_needed",
+   "title": "Reply to: Meeting to plan the rollout",
+   "due_at": "2026-12-04T12:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  },
+  {
+   "id": "d0e220cf73c44c00ab33b48b166ab301",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "95c55169963d42859d1fc880a3ebfff1",
+   "dedupe_key": "95c55169963d42859d1fc880a3ebfff1:task:1ea0b8f31219d2f4",
+   "kind": "task",
+   "title": "Please send the draft agenda by December 7.",
+   "due_at": "2026-12-04T12:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  },
+  {
+   "id": "7f4482c52b6747ff917ef7e61d43ab33",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "95c55169963d42859d1fc880a3ebfff1",
+   "dedupe_key": "95c55169963d42859d1fc880a3ebfff1:meeting:e3b0c44298fc1c14",
+   "kind": "meeting",
+   "title": "Respond to meeting request: Meeting to plan the rollout",
+   "due_at": "2026-12-04T12:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  },
+  {
+   "id": "559ca8d781cf4feeba10ac7a28ea6def",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "ce4eb55277fa4d249991b3a59d5713b3",
+   "dedupe_key": "ce4eb55277fa4d249991b3a59d5713b3:reply_needed:e3b0c44298fc1c14",
+   "kind": "reply_needed",
+   "title": "Reply to: Cannot log in to the dashboard",
+   "due_at": "2026-12-04T12:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  },
+  {
+   "id": "0ae15176abae4c86b2eb52dc4515722a",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "ce4eb55277fa4d249991b3a59d5713b3",
+   "dedupe_key": "ce4eb55277fa4d249991b3a59d5713b3:task:737c233f5f652289",
+   "kind": "task",
+   "title": "Can you help?",
+   "due_at": "2026-12-04T12:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  },
+  {
+   "id": "13cff2105f854e99b81eec8e2bf1ed12",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "4e30dff074d74dd09ed269e57bc7a9ff",
+   "dedupe_key": "4e30dff074d74dd09ed269e57bc7a9ff:reply_needed:e3b0c44298fc1c14",
+   "kind": "reply_needed",
+   "title": "Reply to: Pricing quote for 40 licences",
+   "due_at": "2026-12-04T12:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  },
+  {
+   "id": "09ad831752414a4dae603f6de05af24f",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "53ef3e1d6baa4c6b958c9ebf9eeb8815",
+   "dedupe_key": "53ef3e1d6baa4c6b958c9ebf9eeb8815:reply_needed:e3b0c44298fc1c14",
+   "kind": "reply_needed",
+   "title": "Reply to: Invoice INV-2026-0418",
+   "due_at": "2026-12-05T12:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  },
+  {
+   "id": "1f0041db40b445d2b5fec68a68e282e6",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "53ef3e1d6baa4c6b958c9ebf9eeb8815",
+   "dedupe_key": "53ef3e1d6baa4c6b958c9ebf9eeb8815:task:8aeb783b2ac56287",
+   "kind": "task",
+   "title": "Please find attached invoice INV-2026-0418.",
+   "due_at": "2026-12-05T12:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  },
+  {
+   "id": "f7cd7f87c346461492c28effbdec51af",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "95c55169963d42859d1fc880a3ebfff1",
+   "dedupe_key": "95c55169963d42859d1fc880a3ebfff1:deadline:ce1c976028f2b894",
+   "kind": "deadline",
+   "title": "Deadline 'by December 7'",
+   "due_at": "2026-12-06T17:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  },
+  {
+   "id": "03bfee73e1144a7ab591a845757626e2",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "email_id": "53ef3e1d6baa4c6b958c9ebf9eeb8815",
+   "dedupe_key": "53ef3e1d6baa4c6b958c9ebf9eeb8815:deadline:78027b02ad13740e",
+   "kind": "deadline",
+   "title": "Deadline 'due by 2026-12-20'",
+   "due_at": "2026-12-19T17:00:00Z",
+   "status": "pending",
+   "reminded_at": null,
+   "completed_at": null,
+   "state": "pending"
+  }
+ ],
+ "audit": [
+  {
+   "id": "4d80fc6545414e66b748f407f5069ec7",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.ingested",
+   "entity_type": "Email",
+   "entity_id": "588e3d26d4454084a20ccc5b7cf26414",
+   "details": {
+    "source": "fixture",
+    "flags": []
+   }
+  },
+  {
+   "id": "48177f6a40c944619c854d86938e7e81",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "467f31b9118743bc8c8b85a3e53b2832",
+   "details": {
+    "kind": "reply_needed"
+   }
+  },
+  {
+   "id": "aba8da18ab6040dc83de36d6ff0ea358",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "6ca442eb8f0f4fca94c6bde562c4bb72",
+   "details": {
+    "kind": "task"
+   }
+  },
+  {
+   "id": "4d6048a407114d2490a2ff5859524868",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "draft.created",
+   "entity_type": "Draft",
+   "entity_id": "cbdb9a2c82044e02bbe499fa2a549a88",
+   "details": {
+    "tone": "professional",
+    "mock": true
+   }
+  },
+  {
+   "id": "2d6f99d8ba874cc9a07f78d8bc636750",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.processed",
+   "entity_type": "Email",
+   "entity_id": "588e3d26d4454084a20ccc5b7cf26414",
+   "details": {
+    "category": "inquiry",
+    "priority": "normal",
+    "queue": "customer-service",
+    "rules": [
+     "inquiries"
+    ],
+    "escalated": false,
+    "mock": true
+   }
+  },
+  {
+   "id": "7a8e50c5d33a439bb3d15a5707308eed",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.ingested",
+   "entity_type": "Email",
+   "entity_id": "75f50979d6a24184930637b4afe07bbc",
+   "details": {
+    "source": "fixture",
+    "flags": []
+   }
+  },
+  {
+   "id": "a9261e013d404c6a9fb24a573f8f2ee7",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "04c76b37ddcb4e168a26ab2b22da21a6",
+   "details": {
+    "kind": "reply_needed"
+   }
+  },
+  {
+   "id": "aed37ad687904012924c60c6d0a1c6af",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "draft.created",
+   "entity_type": "Draft",
+   "entity_id": "0f17f6dce2824525b26e0b2acaa8088b",
+   "details": {
+    "tone": "formal",
+    "mock": true
+   }
+  },
+  {
+   "id": "002c6f8c3b64425f8f74db28fa9b12a4",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.processed",
+   "entity_type": "Email",
+   "entity_id": "75f50979d6a24184930637b4afe07bbc",
+   "details": {
+    "category": "complaint",
+    "priority": "urgent",
+    "queue": "priority-review",
+    "rules": [
+     "urgent-complaint",
+     "urgent-any",
+     "complaints"
+    ],
+    "escalated": true,
+    "mock": true
+   }
+  },
+  {
+   "id": "4d4d148338fa44d2945d840b9221b94c",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.ingested",
+   "entity_type": "Email",
+   "entity_id": "95c55169963d42859d1fc880a3ebfff1",
+   "details": {
+    "source": "fixture",
+    "flags": []
+   }
+  },
+  {
+   "id": "860002c0f8ce436aa5dbc97604493490",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "65b5585c880b43ef84496cccf5259b3d",
+   "details": {
+    "kind": "reply_needed"
+   }
+  },
+  {
+   "id": "51f493eb1f374f14bf884ecdb49fdefd",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "f7cd7f87c346461492c28effbdec51af",
+   "details": {
+    "kind": "deadline"
+   }
+  },
+  {
+   "id": "a8bb211de412401d83921a71ce863285",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "d0e220cf73c44c00ab33b48b166ab301",
+   "details": {
+    "kind": "task"
+   }
+  },
+  {
+   "id": "97c1bb0d9e04483f80ea096ce801512d",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "7f4482c52b6747ff917ef7e61d43ab33",
+   "details": {
+    "kind": "meeting"
+   }
+  },
+  {
+   "id": "977a524a44f549cb8e4943b86e7fc5cd",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "draft.created",
+   "entity_type": "Draft",
+   "entity_id": "85ccddd1e3f2436da7e019b1c5b83d00",
+   "details": {
+    "tone": "friendly",
+    "mock": true
+   }
+  },
+  {
+   "id": "91c5eac0313949fe9fe065e9cc3222ee",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.processed",
+   "entity_type": "Email",
+   "entity_id": "95c55169963d42859d1fc880a3ebfff1",
+   "details": {
+    "category": "meeting",
+    "priority": "normal",
+    "queue": "scheduling",
+    "rules": [
+     "meetings"
+    ],
+    "escalated": false,
+    "mock": true
+   }
+  },
+  {
+   "id": "1ebed253a6824b84a7a33b5b5eae3ac3",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.ingested",
+   "entity_type": "Email",
+   "entity_id": "53ef3e1d6baa4c6b958c9ebf9eeb8815",
+   "details": {
+    "source": "fixture",
+    "flags": []
+   }
+  },
+  {
+   "id": "475c329ed98e46888ef35308f0032a78",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "09ad831752414a4dae603f6de05af24f",
+   "details": {
+    "kind": "reply_needed"
+   }
+  },
+  {
+   "id": "b5f5717d083445bb9698b2a6c5ab6d0a",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "03bfee73e1144a7ab591a845757626e2",
+   "details": {
+    "kind": "deadline"
+   }
+  },
+  {
+   "id": "cc207897ee354a4c9c603586210f30c3",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "1f0041db40b445d2b5fec68a68e282e6",
+   "details": {
+    "kind": "task"
+   }
+  },
+  {
+   "id": "1881dfd497b24767837163faf0811d9f",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.processed",
+   "entity_type": "Email",
+   "entity_id": "53ef3e1d6baa4c6b958c9ebf9eeb8815",
+   "details": {
+    "category": "invoice",
+    "priority": "normal",
+    "queue": "finance",
+    "rules": [
+     "invoices"
+    ],
+    "escalated": false,
+    "mock": true
+   }
+  },
+  {
+   "id": "aa13c8b8304a4038a6741f53b835c227",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.ingested",
+   "entity_type": "Email",
+   "entity_id": "ce4eb55277fa4d249991b3a59d5713b3",
+   "details": {
+    "source": "fixture",
+    "flags": []
+   }
+  },
+  {
+   "id": "6ecded087ce74ff8b7d3b1b5cfeb4291",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "559ca8d781cf4feeba10ac7a28ea6def",
+   "details": {
+    "kind": "reply_needed"
+   }
+  },
+  {
+   "id": "b8eb6ca5b7ee46d6af9276e75854f380",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "0ae15176abae4c86b2eb52dc4515722a",
+   "details": {
+    "kind": "task"
+   }
+  },
+  {
+   "id": "61681d4d9d88401fadca4a92465df8f3",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "draft.created",
+   "entity_type": "Draft",
+   "entity_id": "85fa60ee9c004aa7a6e8550e45a3dfbe",
+   "details": {
+    "tone": "professional",
+    "mock": true
+   }
+  },
+  {
+   "id": "a54919c2095c4fe8aa906f1fd731c158",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.processed",
+   "entity_type": "Email",
+   "entity_id": "ce4eb55277fa4d249991b3a59d5713b3",
+   "details": {
+    "category": "support",
+    "priority": "normal",
+    "queue": "support",
+    "rules": [
+     "support"
+    ],
+    "escalated": false,
+    "mock": true
+   }
+  },
+  {
+   "id": "375a462fc5fe4fa29fe83a7d95d4f0d0",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.ingested",
+   "entity_type": "Email",
+   "entity_id": "4e30dff074d74dd09ed269e57bc7a9ff",
+   "details": {
+    "source": "fixture",
+    "flags": []
+   }
+  },
+  {
+   "id": "99482977f20d4d84bdb4542b94cfc01a",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "followup.scheduled",
+   "entity_type": "FollowUp",
+   "entity_id": "13cff2105f854e99b81eec8e2bf1ed12",
+   "details": {
+    "kind": "reply_needed"
+   }
+  },
+  {
+   "id": "e40d66ec3b5c4bd5b1add8e6ff848613",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "system",
+   "action": "draft.created",
+   "entity_type": "Draft",
+   "entity_id": "78ec0e6b82c340e0959dc1525122fa41",
+   "details": {
+    "tone": "professional",
+    "mock": true
+   }
+  },
+  {
+   "id": "ba3d4b0fd3bd487697d69900637b48b8",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.processed",
+   "entity_type": "Email",
+   "entity_id": "4e30dff074d74dd09ed269e57bc7a9ff",
+   "details": {
+    "category": "sales",
+    "priority": "normal",
+    "queue": "sales",
+    "rules": [
+     "sales"
+    ],
+    "escalated": false,
+    "mock": true
+   }
+  },
+  {
+   "id": "a628c366aa9844b7b258329888487659",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.ingested",
+   "entity_type": "Email",
+   "entity_id": "584f7eee0a0849cab3478557c45d3b43",
+   "details": {
+    "source": "fixture",
+    "flags": [
+     "converted_from_html",
+     "blocked_attachment"
+    ]
+   }
+  },
+  {
+   "id": "8a17d78f739e4924bd9d7b299b5861ca",
+   "created_at": "2026-12-03T12:00:00Z",
+   "version": 1,
+   "actor": "demo-user",
+   "action": "email.processed",
+   "entity_type": "Email",
+   "entity_id": "584f7eee0a0849cab3478557c45d3b43",
+   "details": {
+    "category": "spam",
+    "priority": "low",
+    "queue": "spam",
+    "rules": [
+     "spam-quarantine"
+    ],
+    "escalated": false,
+    "mock": true
+   }
+  }
+ ],
+ "analytics": {
+  "email_volume": {
+   "total": 7,
+   "by_day": {
+    "2026-12-03": 7
+   },
+   "needs_human": 4,
+   "escalated": 1
+  },
+  "categories": {
+   "inquiry": 1,
+   "support": 1,
+   "sales": 1,
+   "complaint": 1,
+   "invoice": 1,
+   "meeting": 1,
+   "spam": 1,
+   "other": 0
+  },
+  "priorities": {
+   "low": 1,
+   "normal": 5,
+   "high": 0,
+   "urgent": 1
+  },
+  "average_processing_ms": 1.002,
+  "drafts": {
+   "total": 5,
+   "by_status": {
+    "pending_approval": 5,
+    "approved": 0,
+    "rejected": 0,
+    "cancelled": 0,
+    "sending": 0,
+    "sent": 0,
+    "send_uncertain": 0
+   },
+   "approval_decisions": 0,
+   "rejection_decisions": 0,
+   "approval_rate": null,
+   "sent": 0
+  },
+  "follow_ups": {
+   "pending": 12,
+   "overdue": 1,
+   "completed": 0
+  },
+  "ai_usage": {
+   "mock_calls": 12,
+   "real_calls": 0,
+   "failed_calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "estimated_cost_usd": null,
+   "calls_without_cost_data": 0
+  }
+ },
+ "queues": {
+  "customer-service": {
+   "open": 1,
+   "needs_human": 0,
+   "escalated": 0
+  },
+  "priority-review": {
+   "open": 1,
+   "needs_human": 1,
+   "escalated": 1
+  },
+  "scheduling": {
+   "open": 1,
+   "needs_human": 1,
+   "escalated": 0
+  },
+  "finance": {
+   "open": 1,
+   "needs_human": 1,
+   "escalated": 0
+  },
+  "support": {
+   "open": 1,
+   "needs_human": 0,
+   "escalated": 0
+  },
+  "sales": {
+   "open": 1,
+   "needs_human": 0,
+   "escalated": 0
+  },
+  "spam": {
+   "open": 1,
+   "needs_human": 1,
+   "escalated": 0
+  }
+ },
+ "rules": {
+  "default_queue": "general",
+  "rules": [
+   {
+    "name": "spam-quarantine",
+    "when": {
+     "category": [
+      "spam"
+     ]
+    },
+    "then": {
+     "queue": "spam"
+    },
+    "stop": true
+   },
+   {
+    "name": "blocked-attachment",
+    "when": {
+     "flag": "blocked_attachment"
+    },
+    "then": {
+     "require_human": true,
+     "notify": [
+      "escalations"
+     ]
+    }
+   },
+   {
+    "name": "urgent-complaint",
+    "when": {
+     "category": [
+      "complaint"
+     ],
+     "priority": [
+      "high",
+      "urgent"
+     ]
+    },
+    "then": {
+     "queue": "priority-review",
+     "require_human": true,
+     "escalate": true,
+     "notify": [
+      "escalations"
+     ],
+     "draft_tone": "formal",
+     "follow_up_hours": 2
+    }
+   },
+   {
+    "name": "urgent-any",
+    "when": {
+     "priority": [
+      "urgent"
+     ]
+    },
+    "then": {
+     "require_human": true,
+     "escalate": true,
+     "notify": [
+      "escalations"
+     ]
+    }
+   },
+   {
+    "name": "complaints",
+    "when": {
+     "category": [
+      "complaint"
+     ]
+    },
+    "then": {
+     "queue": "priority-review",
+     "require_human": true,
+     "draft_tone": "formal"
+    }
+   },
+   {
+    "name": "invoices",
+    "when": {
+     "category": [
+      "invoice"
+     ]
+    },
+    "then": {
+     "queue": "finance",
+     "require_human": true,
+     "notify": [
+      "finance"
+     ],
+     "follow_up_hours": 48
+    }
+   },
+   {
+    "name": "meetings",
+    "when": {
+     "category": [
+      "meeting"
+     ]
+    },
+    "then": {
+     "queue": "scheduling",
+     "require_human": true,
+     "draft_tone": "friendly"
+    }
+   },
+   {
+    "name": "support",
+    "when": {
+     "category": [
+      "support"
+     ]
+    },
+    "then": {
+     "queue": "support",
+     "draft_tone": "professional"
+    }
+   },
+   {
+    "name": "sales",
+    "when": {
+     "category": [
+      "sales"
+     ]
+    },
+    "then": {
+     "queue": "sales",
+     "draft_tone": "professional",
+     "notify": [
+      "sales"
+     ]
+    }
+   },
+   {
+    "name": "inquiries",
+    "when": {
+     "category": [
+      "inquiry"
+     ]
+    },
+    "then": {
+     "queue": "customer-service",
+     "draft_tone": "professional"
+    }
+   },
+   {
+    "name": "low-confidence",
+    "when": {
+     "max_confidence": 0.4
+    },
+    "then": {
+     "require_human": true
+    }
+   }
+  ]
+ }
+}

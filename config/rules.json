@@ -1,0 +1,17 @@
+{
+  "default_queue": "general",
+  "rules": [
+    {"name": "spam-quarantine", "when": {"category": ["spam"]}, "then": {"queue": "spam"}, "stop": true},
+    {"name": "blocked-attachment", "when": {"flag": "blocked_attachment"}, "then": {"require_human": true, "notify": ["escalations"]}},
+    {"name": "urgent-complaint", "when": {"category": ["complaint"], "priority": ["high", "urgent"]},
+     "then": {"queue": "priority-review", "require_human": true, "escalate": true, "notify": ["escalations"], "draft_tone": "formal", "follow_up_hours": 2}},
+    {"name": "urgent-any", "when": {"priority": ["urgent"]}, "then": {"require_human": true, "escalate": true, "notify": ["escalations"]}},
+    {"name": "complaints", "when": {"category": ["complaint"]}, "then": {"queue": "priority-review", "require_human": true, "draft_tone": "formal"}},
+    {"name": "invoices", "when": {"category": ["invoice"]}, "then": {"queue": "finance", "require_human": true, "notify": ["finance"], "follow_up_hours": 48}},
+    {"name": "meetings", "when": {"category": ["meeting"]}, "then": {"queue": "scheduling", "require_human": true, "draft_tone": "friendly"}},
+    {"name": "support", "when": {"category": ["support"]}, "then": {"queue": "support", "draft_tone": "professional"}},
+    {"name": "sales", "when": {"category": ["sales"]}, "then": {"queue": "sales", "draft_tone": "professional", "notify": ["sales"]}},
+    {"name": "inquiries", "when": {"category": ["inquiry"]}, "then": {"queue": "customer-service", "draft_tone": "professional"}},
+    {"name": "low-confidence", "when": {"max_confidence": 0.4}, "then": {"require_human": true}}
+  ]
+}
